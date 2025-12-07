@@ -1,0 +1,20 @@
+[project]
+name = "estructura-flask"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "docxtpl==0.20.0",
+    "flask==3.1.2",
+    "granian>=1.0.0",
+    "marshmallow==4.0.1",
+    "pyrefly==0.38.2",
+    "pytest>=8.0.0",
+    "pytest-cov>=4.1.0",
+    "python-dotenv==1.1.1",
+    "python-odt-template==0.5.1",
+    "requests==2.32.5",
+    "weasyprint==65.1",
+    "redis==4.5.5",
+]
