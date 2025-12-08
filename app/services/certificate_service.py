@@ -2,6 +2,7 @@ import datetime
 import os
 import locale
 import logging
+from typing import Optional
 from io import BytesIO
 from app.validators import validar_datos_alumno, validar_contexto, validar_id_alumno
 from app.models import Alumno
